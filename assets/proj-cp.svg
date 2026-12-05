@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="298" viewBox="0 0 490 298" role="img" aria-labelledby="t d">
+<title id="t">Competitive programming framework</title><desc id="d">Competitive programming framework. Modular C++ templates for contests. Templates for graphs, trees and DP, built for contest speed. Solved on Codeforces and HackerRank.</desc>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="490" height="298" rx="14" fill="#0f1a2b" stroke="#22324a" stroke-width="1" />
+<rect x="0" y="26" width="4" height="34" rx="2" fill="#a78bfa" />
+<text x="26" y="50" font-size="19" fill="#eef3fa" font-weight="700" >Competitive programming framework</text>
+<text x="26" y="72" font-size="13" fill="#7d8ba1" >Modular C++ templates for contests</text>
+<text x="26.0" y="120" font-size="26" fill="#e6edf7" font-weight="700" class="m" >2,300+</text>
+<text x="26.0" y="140" font-size="12" fill="#7d8ba1" >problems solved</text>
+<circle cx="31" cy="185.5" r="2.2" fill="#a78bfa"/>
+<text x="42" y="190" font-size="13.5" fill="#b4c2d6" >Templates for graphs, trees and DP, built for contest speed.</text>
+<circle cx="31" cy="209.5" r="2.2" fill="#a78bfa"/>
+<text x="42" y="214" font-size="13.5" fill="#b4c2d6" >Solved on Codeforces and HackerRank.</text>
+<rect x="26" y="258" width="37.8" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="44.9" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >C++</text>
+<rect x="69.8" y="258" width="84.0" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="111.8" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >algorithms</text>
+<rect x="159.8" y="258" width="117.0" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="218.3" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >data structures</text>
+</svg>

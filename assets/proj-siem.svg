@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="298" viewBox="0 0 490 298" role="img" aria-labelledby="t d">
+<title id="t">SIEMSight</title><desc id="d">SIEMSight. Python SIEM log analysis tool. Parses security logs to speed up triage and investigation. Featured in the HackoSquad Cyber Week 2026 Project Showcase.</desc>
+<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="490" height="298" rx="14" fill="#0f1a2b" stroke="#22324a" stroke-width="1" />
+<rect x="0" y="26" width="4" height="34" rx="2" fill="#5aa9ff" />
+<text x="26" y="50" font-size="19" fill="#eef3fa" font-weight="700" >SIEMSight</text>
+<text x="26" y="72" font-size="13" fill="#7d8ba1" >Python SIEM log analysis tool</text>
+<circle cx="31" cy="115.5" r="2.2" fill="#5aa9ff"/>
+<text x="42" y="120" font-size="13.5" fill="#b4c2d6" >Parses security logs to speed up triage and investigation.</text>
+<circle cx="31" cy="139.5" r="2.2" fill="#5aa9ff"/>
+<text x="42" y="144" font-size="13.5" fill="#b4c2d6" >Featured in the HackoSquad Cyber Week 2026 Project Showcase.</text>
+<rect x="26" y="258" width="57.6" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="54.8" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >Python</text>
+<rect x="89.6" y="258" width="44.4" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="111.8" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >SIEM</text>
+<rect x="140.0" y="258" width="97.2" height="22" rx="11" fill="#0d1727" stroke="#24364f" stroke-width="1" />
+<text x="188.6" y="273" font-size="11" fill="#7d8ba1" text-anchor="middle" class="m" >log analysis</text>
+</svg>
