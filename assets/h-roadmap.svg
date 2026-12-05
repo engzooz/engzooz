@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="60" viewBox="0 0 1000 60" role="img" aria-labelledby="t d">
-<title id="t">Roadmap</title><desc id="d">Roadmap: now building: Sentinel, AD, Sysmon</desc>
-<style>text{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="0" y="0" width="1000" height="60" rx="12" fill="#0b1320" /><rect x="20" y="16" width="5" height="28" rx="2.5" fill="#5aa9ff" /><text x="40" y="39" font-size="24" fill="#eef3fa" font-weight="700" >Roadmap</text><text x="980" y="37" font-size="12.5" fill="#6f7f96" text-anchor="end" class="m" >now building: Sentinel, AD, Sysmon</text>
-</svg>
