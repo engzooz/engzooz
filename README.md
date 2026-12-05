@@ -144,8 +144,9 @@ Modular **C++** templates for graphs, trees and DP, built for contest speed.
 |---|---|---|
 | **RedReaper Qualification 2026** | Team *We Will Never Give Up*: **rank 114 of 369 globally** · 1,510 pts · 16 flags (Reverse 5 · OSINT 4 · Misc 3 · DFIR 2 · Crypto 1 · Welcome 1) | 27 Nov 2026 |
 | **TryHackMe "Downtime"** (team event) | Certificate of completion · team *404 found us*, rank 401 · alert triage, threat hunting, forensics and incident response | Oct 2026 |
-| **Demon Warrior** (CTF challenge) | Full chain solved: SQL injection → privilege escalation to root → final decrypt | 2026 |
-| H7CTF 2026 · Null Origin CTF 2026 · LUN4R CTF 2026 Qualifiers | Participated | Sep 2026 |
+| **Demon Warrior** (CTF challenge) | Full chain solved: SQL injection → privilege escalation to root → final decrypt | 2026 Oct|
+| H7CTF 2026 · Null Origin CTF 2026 · LUN4R CTF 2026 Qualifiers | Participated in NULL ORIGIN CTF 2026, an international 24-hour Capture The Flag competition organized by CYBERHX in collaboration with INE, OffSec, Unstop, Render, and Altered Security. Demonstrated problem-solving and cybersecurity skills in addressing complex CTF challenges
+Successfully qualified in the Top 50% globally in a 24-hour international CTF competition supported by OffSec and INE.    | Sep 2026 |
 
 ---
 
