@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="1000" height="44" role="img" aria-label="Tools: Splunk, Wireshark, Nmap, Zeek, VirusTotal, CyberChef, PhishTool, Windows Event Logs, MITRE ATTandCK, Burp Suite, Kali Linux, Python, C++, Sysmon, Sentinel (in progress)">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#0a111c"/><stop offset="1" stop-color="#0a111c" stop-opacity="0"/></linearGradient>
+    <linearGradient id="r" x1="1" x2="0"><stop offset="0" stop-color="#0a111c"/><stop offset="1" stop-color="#0a111c" stop-opacity="0"/></linearGradient>
+    <clipPath id="box"><rect width="1000" height="44" rx="12"/></clipPath>
+  </defs>
+  <style>.tape{animation:run 51.6s linear infinite}@keyframes run{to{transform:translateX(-2322px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect width="1000" height="44" rx="12" fill="#0a111c"/>
+  <g clip-path="url(#box)"><g class="tape" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="15" fill="#7f90ab">
+    <text x="0" y="28" textLength="2322" lengthAdjust="spacing" xml:space="preserve">Splunk   //   Wireshark   //   Nmap   //   Zeek   //   VirusTotal   //   CyberChef   //   PhishTool   //   Windows Event Logs   //   MITRE ATT&amp;CK   //   Burp Suite   //   Kali Linux   //   Python   //   C++   //   Sysmon   //   Sentinel (in progress)   //   </text>
+    <text x="2322" y="28" textLength="2322" lengthAdjust="spacing" xml:space="preserve">Splunk   //   Wireshark   //   Nmap   //   Zeek   //   VirusTotal   //   CyberChef   //   PhishTool   //   Windows Event Logs   //   MITRE ATT&amp;CK   //   Burp Suite   //   Kali Linux   //   Python   //   C++   //   Sysmon   //   Sentinel (in progress)   //   </text>
+  </g><rect width="90" height="44" fill="url(#l)"/><rect x="910" width="90" height="44" fill="url(#r)"/></g>
+  <rect x=".5" y=".5" width="999" height="43" rx="11.5" fill="none" stroke="#1f2d45"/>
+</svg>

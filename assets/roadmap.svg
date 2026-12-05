@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-label="Roadmap: Sentinel and KQL, Active Directory lab, Sysmon and Sigma rules in progress; target SOC Analyst or Threat Hunter role">
+  <defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#5aa9ff" stop-opacity="0"/><stop offset=".6" stop-color="#5aa9ff"/><stop offset="1" stop-color="#bfe0ff"/></linearGradient></defs>
+  <style>@keyframes sw{from{transform:translateX(0)}to{transform:translateX(1210px)}}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pl 2s ease-out infinite}@keyframes pl{0%{transform:scale(1);opacity:.7}100%{transform:scale(3.2);opacity:0}}
+  .sw0{animation:sw 2.8s ease-in-out 0.0s infinite}.sw1{animation:sw 2.8s ease-in-out 0.5s infinite}.sw2{animation:sw 2.8s ease-in-out 1.0s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect width="1000" height="250" rx="18" fill="#0a111c"/><rect x=".5" y=".5" width="999" height="249" rx="17.5" fill="none" stroke="#1f2d45"/>
+  <text x="28" y="34" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13.5" fill="#7f90ab">Now building</text>
+  
+  <text x="28" y="62" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e8eefb">Microsoft Sentinel and KQL</text>
+  <text x="28" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12" fill="#7f90ab">telemetry ingestion, detection rules</text>
+  <rect x="870" y="47" width="102" height="22" rx="11" fill="none" stroke="#ffb454" stroke-width="1.2"/>
+  <text x="921" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#ffb454">in progress</text>
+  <rect x="28" y="90" width="944" height="4" rx="2" fill="#1f2d45"/>
+  <g clip-path="url(#t0)"><rect class="sw0" x="-240" y="90" width="240" height="4" fill="url(#bar)"/></g>
+  <clipPath id="t0"><rect x="28" y="90" width="944" height="4" rx="2"/></clipPath>
+  <text x="28" y="114" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e8eefb">Active Directory lab</text>
+  <text x="28" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12" fill="#7f90ab">identity attack surface, logs</text>
+  <rect x="870" y="99" width="102" height="22" rx="11" fill="none" stroke="#ffb454" stroke-width="1.2"/>
+  <text x="921" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#ffb454">in progress</text>
+  <rect x="28" y="142" width="944" height="4" rx="2" fill="#1f2d45"/>
+  <g clip-path="url(#t1)"><rect class="sw1" x="-240" y="142" width="240" height="4" fill="url(#bar)"/></g>
+  <clipPath id="t1"><rect x="28" y="142" width="944" height="4" rx="2"/></clipPath>
+  <text x="28" y="166" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e8eefb">Sysmon, Sigma rules, detection engineering</text>
+  <text x="28" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12" fill="#7f90ab">rule tuning, adversary behavior</text>
+  <rect x="870" y="151" width="102" height="22" rx="11" fill="none" stroke="#ffb454" stroke-width="1.2"/>
+  <text x="921" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#ffb454">in progress</text>
+  <rect x="28" y="194" width="944" height="4" rx="2" fill="#1f2d45"/>
+  <g clip-path="url(#t2)"><rect class="sw2" x="-240" y="194" width="240" height="4" fill="url(#bar)"/></g>
+  <clipPath id="t2"><rect x="28" y="194" width="944" height="4" rx="2"/></clipPath>
+  <line x1="28" y1="214" x2="972" y2="214" stroke="#1f2d45"/>
+  <circle class="pulse" cx="36" cy="233" r="5" fill="#3ddc97"/><circle cx="36" cy="233" r="5" fill="#3ddc97"/>
+  <text x="54" y="238" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" fill="#d6e0ef">Target milestone: SOC Analyst / Threat Hunter role</text>
+</svg>
