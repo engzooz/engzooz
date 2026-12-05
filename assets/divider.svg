@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 28" width="1000" height="28" role="presentation" aria-hidden="true">
-  <defs><filter id="g"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
-  <path d="M0 14 H400 L412 14 L420 4 L430 24 L438 9 L446 14 H1000" fill="none" stroke="#1f2d45" stroke-width="2" pathLength="1000"/>
-  <path d="M0 14 H400 L412 14 L420 4 L430 24 L438 9 L446 14 H1000" fill="none" stroke="#5aa9ff" stroke-width="2.4" stroke-linecap="round" pathLength="1000" stroke-dasharray="90 910" filter="url(#g)" opacity=".8">
-    <animate attributeName="stroke-dashoffset" from="90" to="-910" dur="3.6s" repeatCount="indefinite"/></path>
-  <path d="M0 14 H400 L412 14 L420 4 L430 24 L438 9 L446 14 H1000" fill="none" stroke="#bfe0ff" stroke-width="2" stroke-linecap="round" pathLength="1000" stroke-dasharray="90 910">
-    <animate attributeName="stroke-dashoffset" from="90" to="-910" dur="3.6s" repeatCount="indefinite"/></path>
-</svg>
