@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header (1).svg" width="100%" alt="Ziad Ayman: SOC Analyst in Training, Blue Team"/>
+<img src="./header.svg" width="100%" alt="Ziad Ayman: SOC Analyst in Training, Blue Team"/>
 
 <br/>
 
@@ -20,7 +20,7 @@
 <td align="center" width="20%"><h2>100%</h2><sub>true positive rate</sub></td>
 <td align="center" width="20%"><h2>1 min</h2><sub>MTTR (platform avg: 4)</sub></td>
 <td align="center" width="20%"><h2>Top 1%</h2><sub>TryHackMe worldwide</sub></td>
-<td align="center" width="20%"><h2>2,300+</h2><sub>problems solved</sub></td>
+<td align="center" width="20%"><h2>2,300+</h2><sub>competitive programming problems</sub></td>
 </tr>
 </table>
 
@@ -30,7 +30,7 @@
 
 I'm a third-year **Computer Science** student at **Minya National University** (class of 2028), focused on defensive security and looking for a **SOC Analyst / Cybersecurity internship**.
 
-I don't just collect certificates. I build proof: hands-on labs, documented investigations and full SOC simulations that show *how* I think, not just *what* I studied.
+I don't just collect certificates. I build proof: hands-on labs, documented investigations, CTF results and full SOC simulations that show *how* I think, not just *what* I studied.
 
 **Right now:** building a home SOC lab with Microsoft Sentinel, Active Directory and Sysmon.
 
@@ -42,7 +42,9 @@ I don't just collect certificates. I build proof: hands-on labs, documented inve
 |---|---|
 | **🔵 SIEM & Detection** | Splunk (SPL, dashboards, event correlation) · brute-force and SYN/FIN scan detection · alert triage |
 | **🟢 Network Security** | Nmap (OS fingerprinting, NSE, stealth scans) · Wireshark (HTTP credential capture, DNS tunneling analysis) |
-| **🔴 Threat Investigation** | VirusTotal · CyberChef · Windows Event Viewer · phishing analysis · MITRE ATT&CK mapping · IOC extraction |
+| **🔴 Threat Investigation** | VirusTotal · CyberChef · PhishTool · Windows Event Viewer · phishing analysis · MITRE ATT&CK mapping · IOC extraction |
+| **🟠 DFIR & Threat Hunting** | Windows event-log analysis · memory and disk forensics · Zeek log hunting *(TryHackMe "Downtime" event)* |
+| **🟣 CTF & Offensive Basics** | Reverse engineering · OSINT · DFIR · crypto · SQL injection → privilege escalation · Burp Suite · Hydra · Dirbuster *(lab level)* |
 | **🟢 Systems & Code** | Linux (Ubuntu, Kali) · Windows · Python · C++ · C# · SQL · HTML/CSS/JS |
 
 <div align="center">
@@ -57,7 +59,7 @@ I don't just collect certificates. I build proof: hands-on labs, documented inve
 <img src="https://img.shields.io/badge/Ubuntu-e95420?style=flat-square&logo=ubuntu&logoColor=white&labelColor=0a0e14"/>
 <img src="https://img.shields.io/badge/Windows-0078d4?style=flat-square&logo=windows&logoColor=white&labelColor=0a0e14"/>
 
-<img src="https://skillicons.dev/icons?i=cpp,python,cs,sql,js,html,css,git,vscode,linux&perline=10&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,cs,js,html,css,git,vscode,linux&perline=9&theme=dark"/>
 
 </div>
 
@@ -119,6 +121,8 @@ Modular **C++** templates for graphs, trees and DP, built for contest speed.
 <summary><b>📖 Writeups</b></summary>
 <br/>
 
+<!-- TODO: turn each item into a link to its repo/folder once it exists. Methodology and lessons only: no flags, no passwords. -->
+
 - Phishing Unfolding: SOC Investigation
 - Credential Dumping (T1003) Detection
 - DNS Tunneling Investigation
@@ -134,12 +138,23 @@ Modular **C++** templates for graphs, trees and DP, built for contest speed.
 
 ---
 
+## 🏁 CTFs & Competitions
+
+| Event | Result | Date |
+|---|---|---|
+| **RedReaper Qualification 2026** | Team *We Will Never Give Up*: **rank 114 of 369 globally** · 1,510 pts · 16 flags (Reverse 5 · OSINT 4 · Misc 3 · DFIR 2 · Crypto 1 · Welcome 1) | 27 Nov 2026 |
+| **TryHackMe "Downtime"** (team event) | Certificate of completion · team *404 found us*, rank 401 · alert triage, threat hunting, forensics and incident response | Oct 2026 |
+| **Demon Warrior** (CTF challenge) | Full chain solved: SQL injection → privilege escalation to root → final decrypt | 2026 |
+| H7CTF 2026 · Null Origin CTF 2026 · LUN4R CTF 2026 Qualifiers | Participated | Sep 2026 |
+
+---
+
 ## 📜 Certifications
 
 | Certification | Issuer | Date |
 |---|---|---|
-| Cybersecurity Defense Analyst Pathway Exam | Cisco Networking Academy | Sep 2026 |
-| Network Security | Huawei ICT Academy | Sep 2026 |
+| HCIA-Security V4.0 Course *(course completion)* | Huawei ICT Academy | Oct 2026 |
+| Cybersecurity Defense Analyst Career Path *(Cisco verified badge)* | Cisco Networking Academy | Sep 2026 |
 | **NSE 3: Certified in Cybersecurity** *(valid until Sep 2028)* | Fortinet | Aug 2026 |
 | Certified Cybersecurity Foundations (CORE) | Hackviser | Jul 2026 |
 | Foundation Level Threat Intelligence Analyst (CTI 101) | ARCX | Jun 2026 |
@@ -154,11 +169,15 @@ Modular **C++** templates for graphs, trees and DP, built for contest speed.
 
 ## 🎯 Experience & Awards
 
-**TryHackMe, Hands-on Labs & SOC Simulations** · *2025 – Present*
-Top 1% globally · 200+ rooms · 30+ badges (Advent of Cyber 2022–2024, Hacker Holidays 2026)
+**TryHackMe, Hands-on Labs & SOC Simulations** · *Oct 2025 – Present*
+Top 1% globally · Sapphire league · 45-day best streak · 200+ rooms · 30+ badges (Advent of Cyber 2021–2024 editions, SOC Simulator, Hacker Holidays 2026)
 
 **ICPC MNU Community, Technical Mentor & Problem Setter** · *2024 – Present*
 Mentoring peers in data structures and algorithms; designing contest problems with full edge-case test suites.
+
+**Remote cybersecurity internship programs** · *2026*
+CodeAlpha (20 Apr – 20 May) · Progree (5 Nov – 5 Dec)
+<!-- TODO: once the completion certificates arrive, add one line per program describing what you actually built or delivered. -->
 
 🏆 **Learner Achievement Award**, Cisco Learn-A-Thon 2026
 🥉 **Honorable Mention**, ECPC Qualifications (Aug 2025)
@@ -168,9 +187,10 @@ Mentoring peers in data structures and algorithms; designing contest problems wi
 ## 🗺️ Roadmap
 
 - [x] Cisco & IBM Cybersecurity Foundations
-- [x] Fortinet NSE 3 · Huawei Network Security
-- [x] Cisco Cybersecurity Defense Analyst Pathway
+- [x] Fortinet NSE 3 · Huawei HCIA-Security course
+- [x] Cisco Cybersecurity Defense Analyst Career Path
 - [x] TryHackMe Top 1% · Splunk · SOC Simulator (90 alerts)
+- [x] RedReaper Qualification 2026 (rank 114 / 369)
 - [ ] Microsoft Sentinel & KQL *(in progress)*
 - [ ] Active Directory lab *(in progress)*
 - [ ] Sysmon, Sigma rules & detection engineering *(in progress)*
