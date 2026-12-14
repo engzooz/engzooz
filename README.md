@@ -185,8 +185,8 @@ _Add your certificate files to the `certificate/` folder and this gallery fills 
 
 ## Experience and leadership
 
-- **TryHackMe: hands-on labs and SOC simulations** *(Oct 2025 - present)*
-  - **Top 1%** globally, Sapphire League, capability score **64**, **5,509** platform events in the last year, **45-day** longest streak, **200+ rooms**, **30+ badges** *(Advent of Cyber 2021-2024, SOC Simulator, Hacker Holidays 2026)*.
+- **TryHackMe: hands-on labs and SOC simulations** 
+  - **Top 1%** globally, Sapphire League, capability score **70**, **5,509** platform events in the last year, **45-day** longest streak, **300+ rooms**, **40+ badges** *(Advent of Cyber 2021-2025, SOC Simulator, Hacker Holidays 2026)*.
 - **ICPC MNU Community: Head of Scientific Committee, mentor and problem setter** *(2024 - present)*
   - Leading scientific committee activities, mentoring students in algorithms and data structures, and crafting contest problems with edge-case test suites.
 - **Remote cybersecurity internships and bootcamps** *(2026)*
